@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+    background: #1c2833;
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0.2; }
+    50% { opacity: 1; }
+    100% { opacity: 0.2; }
+}
+
+.animate-cursor {
+    animation: fadeInOut 1s infinite;
+}
